@@ -6,13 +6,14 @@
 *.user
 Plugins/Developer/RiderLink/*
 
-# Claude Code
+# Claude Code / Local agent caches
 # Track only project-shared skills and agents.
-# All other .claude/ contents (settings, caches, scripts, hooks) are
-# treated as environment-specific and intentionally not tracked.
+# All other .claude/ contents (settings, caches, scripts, hooks) and .agents/
+# are treated as environment-specific and intentionally not tracked.
 .claude/*
 !.claude/skills/
 !.claude/agents/
+.agents/
 .mcp.json
 
 # Visual Studio database file
@@ -52,6 +53,7 @@ Plugins/Developer/RiderLink/*
 *.xcodeproj
 *.xcworkspace
 *.sln
+*.slnx
 *.suo
 *.opensdf
 *.sdf
