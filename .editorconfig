@@ -1,0 +1,34 @@
+# Written by vscode-toolbox (setup_vscode.py). Edit the script, not this file.
+
+root = true
+
+[*]
+charset = utf-8
+
+# Unreal C++ and the C# build rules: tabs, four wide.
+[*.{h,hpp,inl,c,cc,cpp,cs}]
+indent_style = tab
+indent_size = 4
+tab_width = 4
+
+# Shader sources follow the C++ side.
+[*.{usf,ush}]
+indent_style = tab
+indent_size = 4
+tab_width = 4
+
+# The workspace files this script writes are tab indented.
+[*.{json,jsonc}]
+indent_style = tab
+indent_size = 4
+tab_width = 4
+
+# Python is spaces by language convention, whatever the C++ side does.
+[*.py]
+indent_style = space
+indent_size = 4
+
+# Markdown and YAML read better with spaces, and YAML forbids tabs.
+[*.{md,yml,yaml}]
+indent_style = space
+indent_size = 2
