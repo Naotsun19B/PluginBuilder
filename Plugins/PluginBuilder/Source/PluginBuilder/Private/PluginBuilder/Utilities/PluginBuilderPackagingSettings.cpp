@@ -1,4 +1,4 @@
-// Copyright 2022-2026 Naotsun. All Rights Reserved.
+// Copyright 2022-2027 Naotsun. All Rights Reserved.
 
 #include "PluginBuilder/Utilities/PluginBuilderPackagingSettings.h"
 #include "PluginBuilder/Types/HostPlatforms.h"

@@ -1,4 +1,4 @@
-// Copyright 2022-2026 Naotsun. All Rights Reserved.
+// Copyright 2022-2027 Naotsun. All Rights Reserved.
 
 #include "PluginBuilder/Types/EngineVersions.h"
 #include "PluginBuilder/Utilities/PluginBuilderPackagingSettings.h"
